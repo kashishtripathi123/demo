@@ -3,7 +3,7 @@ DB_CONFIG = {
     'user' :'root',
     'password' : 'root',
     'database' : 'student_management',
-    'port' : 2570
+    'port' : 1111
 
     
     
